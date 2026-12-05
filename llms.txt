@@ -1,0 +1,245 @@
+# QuitPayingFor
+
+> Hand-checked lists of free and open-source alternatives to popular paid apps and subscriptions, plus cheaper paid options, with notes on what you give up by switching.
+
+Each app page names the best free pick first, compares every option (cost, platforms, what it's good for), and says when its list and prices were last updated. Open-source project activity is pulled from GitHub daily. Paid prices are approximate; check each vendor's site.
+
+## Design & Creative
+
+- [Free alternatives to Adobe Photoshop](https://quitpayingfor.com/alternatives-to/photoshop/): best free pick GIMP; also Krita, Photopea, Affinity (by Canva)
+- [Free alternatives to Adobe Illustrator](https://quitpayingfor.com/alternatives-to/illustrator/): best free pick Inkscape; also Affinity (by Canva), Vectorpea, Graphite
+- [Free alternatives to Adobe Premiere Pro](https://quitpayingfor.com/alternatives-to/premiere-pro/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to Adobe After Effects](https://quitpayingfor.com/alternatives-to/after-effects/): best free pick Blender; also DaVinci Resolve (free version), Natron, Friction
+- [Free alternatives to Figma](https://quitpayingfor.com/alternatives-to/figma/): best free pick Penpot; also Lunacy, Affinity (by Canva), Excalidraw
+- [Free alternatives to Adobe Lightroom](https://quitpayingfor.com/alternatives-to/lightroom/): best free pick darktable; also RawTherapee, Affinity (by Canva), ART (Another RawTherapee)
+- [Free alternatives to Adobe Audition](https://quitpayingfor.com/alternatives-to/audition/): best free pick Audacity; also Tenacity, ocenaudio, DaVinci Resolve (free version)
+- [Free alternatives to Adobe InDesign](https://quitpayingfor.com/alternatives-to/indesign/): best free pick Affinity (by Canva); also Scribus, Typst, Overleaf
+- [Free alternatives to Cinema 4D](https://quitpayingfor.com/alternatives-to/cinema-4d/): best free pick Blender; also Houdini Apprentice, Wings 3D, Blockbench
+- [Free alternatives to Camtasia](https://quitpayingfor.com/alternatives-to/camtasia/): best free pick OBS Studio; also ShareX, Cap, Shotcut
+- [Free alternatives to Canva Pro](https://quitpayingfor.com/alternatives-to/canva/): best free pick Affinity (by Canva); also Photopea, Pixlr E, Penpot
+- [Free alternatives to Final Cut Pro](https://quitpayingfor.com/alternatives-to/final-cut-pro/): best free pick DaVinci Resolve (free version); also iMovie, Kdenlive, Shotcut
+- [Free alternatives to FL Studio](https://quitpayingfor.com/alternatives-to/fl-studio/): best free pick LMMS; also BandLab, GarageBand, Waveform Free
+- [Free alternatives to Ableton Live](https://quitpayingfor.com/alternatives-to/ableton-live/): best free pick Waveform Free; also BandLab, GarageBand, Ardour
+- [Free alternatives to Adobe Animate](https://quitpayingfor.com/alternatives-to/adobe-animate/): best free pick Synfig Studio; also OpenToonz, Krita, Pencil2D
+- [Free alternatives to AutoCAD](https://quitpayingfor.com/alternatives-to/autocad/): best free pick FreeCAD; also LibreCAD, QCAD, Onshape (free plan)
+- [Free alternatives to SketchUp](https://quitpayingfor.com/alternatives-to/sketchup/): best free pick Blender; also Sweet Home 3D, FreeCAD, Onshape (free plan)
+- [Free alternatives to CapCut Pro](https://quitpayingfor.com/alternatives-to/capcut-pro/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to VEGAS Pro](https://quitpayingfor.com/alternatives-to/vegas-pro/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to CorelDRAW](https://quitpayingfor.com/alternatives-to/coreldraw/): best free pick Inkscape; also Affinity (by Canva), Vectorpea, Lunacy
+- [Free alternatives to Logic Pro](https://quitpayingfor.com/alternatives-to/logic-pro/): best free pick GarageBand; also Ardour, Waveform Free, LMMS
+- [Free alternatives to Pro Tools](https://quitpayingfor.com/alternatives-to/pro-tools/): best free pick Ardour; also Waveform Free, Audacity, Tenacity
+- [Free alternatives to Autodesk Maya](https://quitpayingfor.com/alternatives-to/maya/): best free pick Blender; also Houdini Apprentice, Wings 3D, Daz Studio
+- [Free alternatives to Snagit](https://quitpayingfor.com/alternatives-to/snagit/): best free pick ShareX; also ScreenToGif, OBS Studio, Kap
+- [Free alternatives to Adobe Stock](https://quitpayingfor.com/alternatives-to/adobe-stock/): best free pick Unsplash; also Pexels, Pixabay, Openverse
+- [Free alternatives to Shutterstock](https://quitpayingfor.com/alternatives-to/shutterstock/): best free pick Unsplash; also Pexels, Pixabay, Openverse
+- [Free alternatives to Epidemic Sound](https://quitpayingfor.com/alternatives-to/epidemic-sound/): best free pick YouTube Audio Library; also Incompetech (Kevin MacLeod), Pixabay, Free Music Archive
+- [Free alternatives to Sibelius](https://quitpayingfor.com/alternatives-to/sibelius/): best free pick MuseScore Studio; also LilyPond
+- [Free alternatives to Guitar Pro](https://quitpayingfor.com/alternatives-to/guitar-pro/): best free pick TuxGuitar; also MuseScore Studio
+- [Free alternatives to Wondershare Filmora](https://quitpayingfor.com/alternatives-to/filmora/): best free pick Shotcut; also Kdenlive, OpenShot, DaVinci Resolve (free version)
+- [Free alternatives to Capture One](https://quitpayingfor.com/alternatives-to/capture-one/): best free pick darktable; also RawTherapee, ART (Another RawTherapee), Ansel
+- [Free alternatives to Clip Studio Paint](https://quitpayingfor.com/alternatives-to/clip-studio-paint/): best free pick Krita; also OpenToonz, Pencil2D, Tahoma2D
+- [Free alternatives to Toon Boom Harmony](https://quitpayingfor.com/alternatives-to/toon-boom-harmony/): best free pick OpenToonz; also Tahoma2D, Synfig Studio, Pencil2D
+- [Free alternatives to Sketch](https://quitpayingfor.com/alternatives-to/sketch/): best free pick Penpot; also Lunacy, Inkscape
+- [Free alternatives to ACDSee](https://quitpayingfor.com/alternatives-to/acdsee/): best free pick digiKam; also Shotwell, darktable
+- [Free alternatives to Luminar Neo](https://quitpayingfor.com/alternatives-to/luminar-neo/): best free pick darktable; also RawTherapee, GIMP, Krita
+
+## Office & Productivity
+
+- [Free alternatives to Microsoft 365 (Office)](https://quitpayingfor.com/alternatives-to/microsoft-office/): best free pick LibreOffice; also ONLYOFFICE Desktop Editors, Google Docs, Sheets & Slides, Microsoft 365 on the web (free)
+- [Free alternatives to Notion](https://quitpayingfor.com/alternatives-to/notion/): best free pick AppFlowy; also AFFiNE, Anytype, Obsidian
+- [Free alternatives to Evernote](https://quitpayingfor.com/alternatives-to/evernote/): best free pick Joplin; also Obsidian, Notesnook, Standard Notes
+- [Free alternatives to Trello](https://quitpayingfor.com/alternatives-to/trello/): best free pick WeKan; also Planka, Kanboard, Vikunja
+- [Free alternatives to Adobe Acrobat](https://quitpayingfor.com/alternatives-to/adobe-acrobat/): best free pick Stirling-PDF; also PDF-XChange Editor (free mode), PDFsam Basic, LibreOffice Draw
+- [Free alternatives to Grammarly Premium](https://quitpayingfor.com/alternatives-to/grammarly/): best free pick LanguageTool; also Harper, Hemingway Editor (web), Vale
+- [Free alternatives to Todoist](https://quitpayingfor.com/alternatives-to/todoist/): best free pick Microsoft To Do; also Super Productivity, Vikunja, Tasks.org
+- [Free alternatives to 1Password](https://quitpayingfor.com/alternatives-to/1password/): best free pick Bitwarden; also Proton Pass, KeePassXC, Vaultwarden
+- [Free alternatives to LastPass](https://quitpayingfor.com/alternatives-to/lastpass/): best free pick Bitwarden; also Proton Pass, KeePassXC, Vaultwarden
+- [Free alternatives to Microsoft Word](https://quitpayingfor.com/alternatives-to/microsoft-word/): best free pick LibreOffice; also Google Docs, Sheets & Slides, ONLYOFFICE Desktop Editors, Microsoft 365 on the web (free)
+- [Free alternatives to Microsoft Excel](https://quitpayingfor.com/alternatives-to/microsoft-excel/): best free pick LibreOffice; also Google Docs, Sheets & Slides, ONLYOFFICE Desktop Editors, Microsoft 365 on the web (free)
+- [Free alternatives to Microsoft PowerPoint](https://quitpayingfor.com/alternatives-to/microsoft-powerpoint/): best free pick LibreOffice; also Google Docs, Sheets & Slides, ONLYOFFICE Desktop Editors, Apple Pages, Numbers & Keynote
+- [Free alternatives to Dashlane](https://quitpayingfor.com/alternatives-to/dashlane/): best free pick Bitwarden; also Proton Pass, KeePassXC, KeePassDX
+- [Free alternatives to TextExpander](https://quitpayingfor.com/alternatives-to/textexpander/): best free pick Espanso; also Beeftext, AutoHotkey
+- [Free alternatives to MindManager](https://quitpayingfor.com/alternatives-to/mindmanager/): best free pick Freeplane; also draw.io (diagrams.net), Excalidraw
+- [Free alternatives to Nitro PDF Pro](https://quitpayingfor.com/alternatives-to/nitro-pdf/): best free pick Stirling-PDF; also PDF-XChange Editor (free mode), PDFsam Basic, PDF Arranger
+- [Free alternatives to Things 3](https://quitpayingfor.com/alternatives-to/things-3/): best free pick Super Productivity; also Microsoft To Do, Vikunja, Planify
+
+## Business & Communication
+
+- [Free alternatives to Zoom](https://quitpayingfor.com/alternatives-to/zoom/): best free pick Jitsi Meet; also Google Meet (free), BigBlueButton, Nextcloud Talk
+- [Free alternatives to Slack](https://quitpayingfor.com/alternatives-to/slack/): best free pick Mattermost; also Rocket.Chat, Zulip, Element
+- [Free alternatives to Microsoft Teams](https://quitpayingfor.com/alternatives-to/microsoft-teams/): best free pick Mattermost; also Element, Jitsi Meet, Rocket.Chat
+- [Free alternatives to DocuSign](https://quitpayingfor.com/alternatives-to/docusign/): best free pick DocuSeal; also Documenso, OpenSign, LibreSign
+- [Free alternatives to QuickBooks](https://quitpayingfor.com/alternatives-to/quickbooks/): best free pick Wave; also GnuCash, Manager, Zoho Books (free plan)
+- [Free alternatives to Mailchimp](https://quitpayingfor.com/alternatives-to/mailchimp/): best free pick MailerLite (free plan); also Brevo (free plan), Kit (free plan), listmonk
+- [Free alternatives to Calendly](https://quitpayingfor.com/alternatives-to/calendly/): best free pick Cal.com; also Google Calendar appointment schedules, Easy!Appointments, Rallly
+- [Free alternatives to Salesforce](https://quitpayingfor.com/alternatives-to/salesforce/): best free pick HubSpot CRM (free); also Twenty, EspoCRM, SuiteCRM
+- [Free alternatives to Typeform](https://quitpayingfor.com/alternatives-to/typeform/): best free pick Tally; also Google Forms, OpnForm, HeyForm
+- [Free alternatives to Shopify](https://quitpayingfor.com/alternatives-to/shopify/): best free pick WooCommerce; also Square Online (free plan), PrestaShop, OpenCart
+- [Free alternatives to Asana](https://quitpayingfor.com/alternatives-to/asana/): best free pick Plane; also OpenProject, Huly, Taiga
+- [Free alternatives to monday.com](https://quitpayingfor.com/alternatives-to/monday-com/): best free pick Plane; also Baserow, NocoDB, OpenProject
+- [Free alternatives to ClickUp](https://quitpayingfor.com/alternatives-to/clickup/): best free pick Huly; also Plane, AppFlowy, OpenProject
+- [Free alternatives to FreshBooks](https://quitpayingfor.com/alternatives-to/freshbooks/): best free pick Wave; also GnuCash, Manager, Zoho Books (free plan)
+- [Free alternatives to Xero](https://quitpayingfor.com/alternatives-to/xero/): best free pick Wave; also GnuCash, Manager, Zoho Books (free plan)
+- [Free alternatives to Pipedrive](https://quitpayingfor.com/alternatives-to/pipedrive/): best free pick HubSpot CRM (free); also Twenty, EspoCRM, SuiteCRM
+- [Free alternatives to Webex](https://quitpayingfor.com/alternatives-to/webex/): best free pick Jitsi Meet; also Google Meet (free), BigBlueButton, Element
+- [Free alternatives to Jotform](https://quitpayingfor.com/alternatives-to/jotform/): best free pick Tally; also Google Forms, OpnForm, Formbricks
+- [Free alternatives to Microsoft Project](https://quitpayingfor.com/alternatives-to/microsoft-project/): best free pick ProjectLibre; also GanttProject, OpenProject, Plane
+- [Free alternatives to Smartsheet](https://quitpayingfor.com/alternatives-to/smartsheet/): best free pick Grist; also NocoDB, Baserow, Teable
+- [Free alternatives to Superhuman](https://quitpayingfor.com/alternatives-to/superhuman/): best free pick Thunderbird; also Mailspring
+
+## Developer & IT
+
+- [Free alternatives to Postman](https://quitpayingfor.com/alternatives-to/postman/): best free pick Bruno; also Hoppscotch, Insomnia, Yaak
+- [Free alternatives to JetBrains IDEs](https://quitpayingfor.com/alternatives-to/jetbrains/): best free pick Visual Studio Code; also VSCodium, Zed, Apache NetBeans
+- [Free alternatives to Docker Desktop](https://quitpayingfor.com/alternatives-to/docker-desktop/): best free pick Podman Desktop; also Rancher Desktop, Colima, Docker Engine (Linux)
+- [Free alternatives to Tableau](https://quitpayingfor.com/alternatives-to/tableau/): best free pick Looker Studio; also Power BI Desktop, Metabase, Apache Superset
+- [Free alternatives to Airtable](https://quitpayingfor.com/alternatives-to/airtable/): best free pick Baserow; also NocoDB, Grist, Teable
+- [Free alternatives to Zapier](https://quitpayingfor.com/alternatives-to/zapier/): best free pick Make (free plan); also n8n, Activepieces, Node-RED
+- [Free alternatives to Jira](https://quitpayingfor.com/alternatives-to/jira/): best free pick Plane; also OpenProject, Taiga, Leantime
+- [Free alternatives to Sublime Text](https://quitpayingfor.com/alternatives-to/sublime-text/): best free pick Visual Studio Code; also VSCodium, Zed, Neovim
+- [Free alternatives to GitHub Copilot Pro](https://quitpayingfor.com/alternatives-to/github-copilot/): best free pick GitHub Copilot Free; also Continue, Cline, Aider
+- [Free alternatives to Navicat](https://quitpayingfor.com/alternatives-to/navicat/): best free pick DBeaver Community; also Beekeeper Studio Community, HeidiSQL
+- [Free alternatives to Beyond Compare](https://quitpayingfor.com/alternatives-to/beyond-compare/): best free pick WinMerge; also Meld
+- [Free alternatives to Termius](https://quitpayingfor.com/alternatives-to/termius/): best free pick Tabby; also Windows Terminal
+- [Free alternatives to Visual Studio Professional](https://quitpayingfor.com/alternatives-to/visual-studio-pro/): best free pick Visual Studio Code; also VSCodium, Eclipse IDE
+
+## Utilities & Everyday
+
+- [Free alternatives to TeamViewer](https://quitpayingfor.com/alternatives-to/teamviewer/): best free pick RustDesk; also Chrome Remote Desktop, AnyDesk (personal use), MeshCentral
+- [Free alternatives to Dropbox](https://quitpayingfor.com/alternatives-to/dropbox/): best free pick Google Drive (15 GB free); also Nextcloud, Syncthing, Proton Drive (free plan)
+- [Free alternatives to Plex Pass](https://quitpayingfor.com/alternatives-to/plex-pass/): best free pick Jellyfin; also Kodi, Universal Media Server, Navidrome
+- [Free alternatives to WinRAR](https://quitpayingfor.com/alternatives-to/winrar/): best free pick 7-Zip; also NanaZip, PeaZip, Windows File Explorer (built-in)
+- [Free alternatives to Microsoft Visio](https://quitpayingfor.com/alternatives-to/visio/): best free pick draw.io (diagrams.net); also yEd Graph Editor, LibreOffice Draw, Excalidraw
+- [Free alternatives to Lucidchart](https://quitpayingfor.com/alternatives-to/lucidchart/): best free pick draw.io (diagrams.net); also Excalidraw, yEd Graph Editor, Mermaid
+- [Free alternatives to CCleaner Pro](https://quitpayingfor.com/alternatives-to/ccleaner/): best free pick BleachBit; also Storage Sense (built into Windows), WizTree, Czkawka
+- [Free alternatives to CleanMyMac](https://quitpayingfor.com/alternatives-to/cleanmymac/): best free pick AppCleaner; also OnyX, GrandPerspective, Czkawka
+- [Free alternatives to Parallels Desktop](https://quitpayingfor.com/alternatives-to/parallels/): best free pick UTM; also VMware Fusion, VirtualBox
+- [Free alternatives to Keyboard Maestro](https://quitpayingfor.com/alternatives-to/keyboard-maestro/): best free pick Hammerspoon; also Espanso
+- [Free alternatives to Magnet](https://quitpayingfor.com/alternatives-to/magnet/): best free pick Rectangle; also Loop, AeroSpace
+- [Free alternatives to Bartender](https://quitpayingfor.com/alternatives-to/bartender/): best free pick Ice; also Hidden Bar
+- [Free alternatives to CleanShot X](https://quitpayingfor.com/alternatives-to/cleanshot-x/): best free pick Flameshot; also ShareX, Cap, Kap
+
+## AI Tools
+
+- [Free alternatives to ChatGPT Plus](https://quitpayingfor.com/alternatives-to/chatgpt-plus/): best free pick Ollama; also LM Studio, Jan, GPT4All
+- [Free alternatives to Claude Pro](https://quitpayingfor.com/alternatives-to/claude-pro/): best free pick Ollama; also LM Studio, Jan, GPT4All
+- [Free alternatives to Midjourney](https://quitpayingfor.com/alternatives-to/midjourney/): best free pick ComfyUI; also InvokeAI, Krita AI Diffusion, Draw Things
+- [Free alternatives to Otter.ai](https://quitpayingfor.com/alternatives-to/otter-ai/): best free pick Buzz; also Vibe, noScribe, MacWhisper (free version)
+- [Free alternatives to Adobe Firefly](https://quitpayingfor.com/alternatives-to/adobe-firefly/): best free pick ComfyUI; also InvokeAI, Krita AI Diffusion, SD.Next
+- [Free alternatives to Google AI Pro (Gemini)](https://quitpayingfor.com/alternatives-to/gemini-advanced/): best free pick Ollama; also LM Studio, Jan, Open WebUI
+- [Free alternatives to Perplexity Pro](https://quitpayingfor.com/alternatives-to/perplexity-pro/): best free pick Open WebUI; also LibreChat, Jan, AnythingLLM
+- [Free alternatives to Descript](https://quitpayingfor.com/alternatives-to/descript/): best free pick Buzz; also Vibe, noScribe, whisper.cpp
+- [Free alternatives to Jasper](https://quitpayingfor.com/alternatives-to/jasper/): best free pick Open WebUI; also LibreChat, Jan, LM Studio
+
+## Education & Research
+
+- [Free alternatives to EndNote](https://quitpayingfor.com/alternatives-to/endnote/): best free pick Zotero; also Mendeley Reference Manager, JabRef, BibDesk
+- [Free alternatives to Mendeley](https://quitpayingfor.com/alternatives-to/mendeley/): best free pick Zotero; also JabRef, BibDesk, Papis
+- [Free alternatives to MATLAB](https://quitpayingfor.com/alternatives-to/matlab/): best free pick GNU Octave; also Python with NumPy & SciPy, Spyder, Julia
+- [Free alternatives to IBM SPSS Statistics](https://quitpayingfor.com/alternatives-to/spss/): best free pick JASP; also jamovi, PSPP, R with RStudio Desktop
+- [Free alternatives to Mathematica](https://quitpayingfor.com/alternatives-to/mathematica/): best free pick SageMath; also SymPy, Maxima, GeoGebra
+- [Free alternatives to Quizlet Plus](https://quitpayingfor.com/alternatives-to/quizlet-plus/): best free pick Anki; also Knowt, AnkiDroid, RemNote (free plan)
+- [Free alternatives to Stata](https://quitpayingfor.com/alternatives-to/stata/): best free pick R with RStudio Desktop; also JASP, jamovi, gretl
+- [Free alternatives to Minitab](https://quitpayingfor.com/alternatives-to/minitab/): best free pick JASP; also jamovi, PSPP, R with RStudio Desktop
+- [Free alternatives to Duolingo Super](https://quitpayingfor.com/alternatives-to/duolingo-super/): best free pick Duolingo (free plan); also Language Transfer, Mango Languages (through your library), Anki
+- [Free alternatives to Babbel](https://quitpayingfor.com/alternatives-to/babbel/): best free pick Duolingo (free plan); also Language Transfer, Mango Languages (through your library), Anki
+- [Free alternatives to Rosetta Stone](https://quitpayingfor.com/alternatives-to/rosetta-stone/): best free pick Duolingo (free plan); also Language Transfer, Mango Languages (through your library), Anki
+- [Free alternatives to MasterClass](https://quitpayingfor.com/alternatives-to/masterclass/): best free pick Khan Academy; also MIT OpenCourseWare, freeCodeCamp, LinkedIn Learning (through your library)
+- [Free alternatives to Skillshare](https://quitpayingfor.com/alternatives-to/skillshare/): best free pick Khan Academy; also MIT OpenCourseWare, freeCodeCamp, LinkedIn Learning (through your library)
+- [Free alternatives to Coursera Plus](https://quitpayingfor.com/alternatives-to/coursera-plus/): best free pick Khan Academy; also MIT OpenCourseWare, freeCodeCamp, LinkedIn Learning (through your library)
+- [Free alternatives to Typesy](https://quitpayingfor.com/alternatives-to/typesy/): best free pick keybr.com; also Monkeytype
+- [Free alternatives to Simply Piano](https://quitpayingfor.com/alternatives-to/simply-piano/): best free pick Neothesia; also PianoBooster
+
+## Writing
+
+- [Free alternatives to Scrivener](https://quitpayingfor.com/alternatives-to/scrivener/): best free pick Manuskript; also novelWriter, bibisco, yWriter
+- [Free alternatives to Final Draft](https://quitpayingfor.com/alternatives-to/final-draft/): best free pick Story Architect (STARC); also Beat, WriterDuet (free plan), Trelby
+- [Free alternatives to Ulysses](https://quitpayingfor.com/alternatives-to/ulysses/): best free pick Obsidian; also Zettlr, MarkText, Bear (free version)
+- [Free alternatives to ProWritingAid Premium](https://quitpayingfor.com/alternatives-to/prowritingaid/): best free pick LanguageTool; also Harper, Hemingway Editor (web), Vale
+- [Free alternatives to iA Writer](https://quitpayingfor.com/alternatives-to/ia-writer/): best free pick ghostwriter; also MarkText, Zettlr, Obsidian
+
+## Marketing & Websites
+
+- [Free alternatives to Hootsuite](https://quitpayingfor.com/alternatives-to/hootsuite/): best free pick Buffer (free plan); also Meta Business Suite, Postiz, Mixpost
+- [Free alternatives to Buffer](https://quitpayingfor.com/alternatives-to/buffer/): best free pick Meta Business Suite; also Postiz, Mixpost, Publer (free plan)
+- [Free alternatives to Zendesk](https://quitpayingfor.com/alternatives-to/zendesk/): best free pick Freshdesk (free plan); also Zammad, FreeScout, osTicket
+- [Free alternatives to Intercom](https://quitpayingfor.com/alternatives-to/intercom/): best free pick tawk.to; also Crisp (free plan), Chatwoot, Rocket.Chat
+- [Free alternatives to Toggl Track](https://quitpayingfor.com/alternatives-to/toggl/): best free pick Clockify; also solidtime, Kimai, ActivityWatch
+- [Free alternatives to Squarespace](https://quitpayingfor.com/alternatives-to/squarespace/): best free pick WordPress; also Google Sites, Carrd (free plan), Ghost
+- [Free alternatives to Wix](https://quitpayingfor.com/alternatives-to/wix/): best free pick WordPress; also Google Sites, Carrd (free plan), Ghost
+- [Free alternatives to Loom](https://quitpayingfor.com/alternatives-to/loom/): best free pick Cap; also Screenity, OBS Studio, ShareX
+- [Free alternatives to Linktree Pro](https://quitpayingfor.com/alternatives-to/linktree/): best free pick LittleLink; also LinkStack, Carrd (free plan), Beacons (free plan)
+- [Free alternatives to Bitly](https://quitpayingfor.com/alternatives-to/bitly/): best free pick Dub; also Kutt, Shlink, YOURLS
+- [Free alternatives to SurveyMonkey](https://quitpayingfor.com/alternatives-to/surveymonkey/): best free pick Google Forms; also Tally, LimeSurvey, Formbricks
+- [Free alternatives to Webflow](https://quitpayingfor.com/alternatives-to/webflow/): best free pick WordPress; also Ghost, Hugo, Carrd (free plan)
+- [Free alternatives to Constant Contact](https://quitpayingfor.com/alternatives-to/constant-contact/): best free pick MailerLite (free plan); also Brevo (free plan), Kit (free plan), listmonk
+- [Free alternatives to Sprout Social](https://quitpayingfor.com/alternatives-to/sprout-social/): best free pick Buffer (free plan); also Meta Business Suite, Postiz, Mixpost
+- [Free alternatives to Vimeo](https://quitpayingfor.com/alternatives-to/vimeo/): best free pick YouTube (unlisted videos); also PeerTube
+- [Free alternatives to Semrush](https://quitpayingfor.com/alternatives-to/semrush/): best free pick Google Search Console; also Bing Webmaster Tools, Ahrefs Webmaster Tools, Google Keyword Planner
+- [Free alternatives to Ahrefs](https://quitpayingfor.com/alternatives-to/ahrefs/): best free pick Google Search Console; also Bing Webmaster Tools, Ahrefs Webmaster Tools, Google Keyword Planner
+
+## Personal Finance & Home
+
+- [Free alternatives to YNAB (You Need A Budget)](https://quitpayingfor.com/alternatives-to/ynab/): best free pick Actual Budget; also Goodbudget (free plan), Firefly III, HomeBank
+- [Free alternatives to Quicken](https://quitpayingfor.com/alternatives-to/quicken/): best free pick GnuCash; also Money Manager Ex, KMyMoney, HomeBank
+- [Free alternatives to Google One storage (Google Photos)](https://quitpayingfor.com/alternatives-to/google-one/): best free pick Immich; also Ente Photos, PhotoPrism, Nextcloud Memories
+- [Free alternatives to Backblaze](https://quitpayingfor.com/alternatives-to/backblaze/): best free pick Kopia; also Duplicati, restic, BorgBackup
+- [Free alternatives to Monarch Money](https://quitpayingfor.com/alternatives-to/monarch-money/): best free pick Actual Budget; also Firefly III, Goodbudget (free plan), HomeBank
+- [Free alternatives to iCloud+](https://quitpayingfor.com/alternatives-to/icloud-plus/): best free pick Google Drive (15 GB free); also Proton Drive (free plan), Ente Photos, Immich
+- [Free alternatives to IDrive](https://quitpayingfor.com/alternatives-to/idrive/): best free pick Kopia; also Duplicati, restic, BorgBackup
+- [Free alternatives to TurboTax](https://quitpayingfor.com/alternatives-to/turbotax/): best free pick Cash App Taxes; also FreeTaxUSA, IRS Free File, VITA free tax help
+- [Free alternatives to H&R Block Online](https://quitpayingfor.com/alternatives-to/hr-block/): best free pick Cash App Taxes; also FreeTaxUSA, IRS Free File, VITA free tax help
+- [Free alternatives to Headspace](https://quitpayingfor.com/alternatives-to/headspace/): best free pick Medito; also Insight Timer (free plan), Healthy Minds Program, UCLA Mindful
+- [Free alternatives to Calm](https://quitpayingfor.com/alternatives-to/calm/): best free pick Medito; also Insight Timer (free plan), Healthy Minds Program, UCLA Mindful
+- [Free alternatives to MyFitnessPal Premium](https://quitpayingfor.com/alternatives-to/myfitnesspal/): best free pick Cronometer (free plan); also FatSecret, OpenNutriTracker
+- [Free alternatives to Ancestry](https://quitpayingfor.com/alternatives-to/ancestry/): best free pick FamilySearch; also Ancestry Library Edition, Find a Grave, Chronicling America
+
+## Streaming & Entertainment
+
+- [Free alternatives to Spotify Premium](https://quitpayingfor.com/alternatives-to/spotify-premium/): best free pick Spotify Free; also YouTube Music (free), Pandora (free), SoundCloud (free)
+- [Free alternatives to Apple Music](https://quitpayingfor.com/alternatives-to/apple-music/): best free pick Spotify Free; also YouTube Music (free), Amazon Music Free, Pandora (free)
+- [Free alternatives to SiriusXM](https://quitpayingfor.com/alternatives-to/siriusxm/): best free pick iHeartRadio; also TuneIn (free), Radio Garden, Pandora (free)
+- [Free alternatives to Netflix](https://quitpayingfor.com/alternatives-to/netflix/): best free pick Tubi; also Pluto TV, The Roku Channel, Kanopy
+- [Free alternatives to Hulu](https://quitpayingfor.com/alternatives-to/hulu/): best free pick Pluto TV; also Tubi, The Roku Channel, Samsung TV Plus
+- [Free alternatives to HBO Max](https://quitpayingfor.com/alternatives-to/hbo-max/): best free pick Kanopy; also Tubi, The Roku Channel, Pluto TV
+- [Free alternatives to Disney+](https://quitpayingfor.com/alternatives-to/disney-plus/): best free pick PBS KIDS Video; also Tubi, Pluto TV, The Roku Channel
+- [Free alternatives to Paramount+](https://quitpayingfor.com/alternatives-to/paramount-plus/): best free pick Pluto TV; also Tubi, The Roku Channel, Samsung TV Plus
+- [Free alternatives to Peacock](https://quitpayingfor.com/alternatives-to/peacock/): best free pick The Roku Channel; also Pluto TV, Tubi, Xumo Play
+- [Free alternatives to Amazon Prime Video](https://quitpayingfor.com/alternatives-to/prime-video/): best free pick Tubi; also Pluto TV, The Roku Channel, Kanopy
+- [Free alternatives to YouTube Premium](https://quitpayingfor.com/alternatives-to/youtube-premium/): best free pick uBlock Origin; also FreeTube, NewPipe, YouTube Music (free)
+- [Free alternatives to Audible](https://quitpayingfor.com/alternatives-to/audible/): best free pick Libby; also hoopla, LibriVox, Spotify (free audiobooks and podcasts)
+- [Free alternatives to Kindle Unlimited](https://quitpayingfor.com/alternatives-to/kindle-unlimited/): best free pick Libby; also Open Library, Project Gutenberg, Standard Ebooks
+- [Free alternatives to YouTube TV](https://quitpayingfor.com/alternatives-to/youtube-tv/): best free pick Pluto TV; also The Roku Channel, Samsung TV Plus, Xumo Play
+- [Free alternatives to Sling TV](https://quitpayingfor.com/alternatives-to/sling-tv/): best free pick Pluto TV; also The Roku Channel, Samsung TV Plus, Xumo Play
+- [Free alternatives to Apple TV+](https://quitpayingfor.com/alternatives-to/apple-tv-plus/): best free pick Tubi; also Pluto TV, The Roku Channel, Kanopy
+- [Free alternatives to TIDAL](https://quitpayingfor.com/alternatives-to/tidal/): best free pick Spotify Free; also YouTube Music (free), Amazon Music Free, SoundCloud (free)
+- [Free alternatives to Everand (Scribd)](https://quitpayingfor.com/alternatives-to/everand/): best free pick Libby; also hoopla, Open Library, Standard Ebooks
+- [Free alternatives to Xbox Game Pass](https://quitpayingfor.com/alternatives-to/xbox-game-pass/): best free pick Epic Games Store free games; also Free-to-play games on Steam, itch.io free games
+- [Free alternatives to Crunchyroll](https://quitpayingfor.com/alternatives-to/crunchyroll/): best free pick RetroCrush; also Tubi, Pluto TV, The Roku Channel
+
+## Privacy & Security
+
+- [Free alternatives to NordVPN](https://quitpayingfor.com/alternatives-to/nordvpn/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to ExpressVPN](https://quitpayingfor.com/alternatives-to/expressvpn/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to Surfshark](https://quitpayingfor.com/alternatives-to/surfshark/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to CyberGhost VPN](https://quitpayingfor.com/alternatives-to/cyberghost/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to Private Internet Access](https://quitpayingfor.com/alternatives-to/pia/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to Norton 360](https://quitpayingfor.com/alternatives-to/norton-360/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to McAfee Total Protection](https://quitpayingfor.com/alternatives-to/mcafee/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+
+## Lists
+
+- [Open-source alternatives to popular paid software](https://quitpayingfor.com/open-source-alternatives/)
+- [Free Mac apps that replace paid software](https://quitpayingfor.com/free-mac-apps/)
+- [Free Windows programs that replace paid software](https://quitpayingfor.com/free-windows-apps/)
+- [Linux alternatives to popular paid software](https://quitpayingfor.com/free-linux-apps/)
+- [Free online tools: no download needed](https://quitpayingfor.com/free-online-tools/)
+- [Free iPhone and Android apps that replace paid ones](https://quitpayingfor.com/free-phone-apps/)
+- [Cheaper paid alternatives](https://quitpayingfor.com/cheaper-alternatives/)
+- [Savings calculator](https://quitpayingfor.com/savings-calculator/)
+
+## Optional
+
+- [Best Free Password Managers to Replace 1Password or LastPass](https://quitpayingfor.com/blog/best-free-password-managers/)
+- [How to Replace Adobe Creative Cloud for Free](https://quitpayingfor.com/blog/replace-adobe-creative-cloud-for-free/)
+- [Free Microsoft Office Alternatives: Which One Should You Use?](https://quitpayingfor.com/blog/free-microsoft-office-alternatives-compared/)
