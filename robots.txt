@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /watch/data/
+Sitemap: https://quitpayingfor.com/sitemap.xml
+Sitemap: https://quitpayingfor.com/sitemap.txt
