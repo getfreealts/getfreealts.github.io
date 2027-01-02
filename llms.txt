@@ -1,0 +1,348 @@
+# QuitPayingFor
+
+> Hand-checked lists of free and open-source alternatives to popular paid apps and subscriptions, plus cheaper paid options, with notes on what you give up by switching.
+
+Each app page names the best free pick first, compares every option (cost, platforms, what it's good for), and says when its list and prices were last updated. Open-source project activity is pulled from GitHub daily. Paid prices are approximate; check each vendor's site.
+
+## Design & Creative
+
+- [Free alternatives to Adobe Photoshop](https://getfreealts.github.io/alternatives-to/photoshop/): best free pick GIMP; also Krita, Photopea, Affinity (by Canva)
+- [Free alternatives to Adobe Illustrator](https://getfreealts.github.io/alternatives-to/illustrator/): best free pick Inkscape; also Affinity (by Canva), Vectorpea, Graphite
+- [Free alternatives to Adobe Premiere Pro](https://getfreealts.github.io/alternatives-to/premiere-pro/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to Adobe After Effects](https://getfreealts.github.io/alternatives-to/after-effects/): best free pick Blender; also DaVinci Resolve (free version), Natron, Friction
+- [Free alternatives to Figma](https://getfreealts.github.io/alternatives-to/figma/): best free pick Penpot; also Lunacy, Affinity (by Canva), Excalidraw
+- [Free alternatives to Adobe Lightroom](https://getfreealts.github.io/alternatives-to/lightroom/): best free pick darktable; also RawTherapee, Affinity (by Canva), ART (Another RawTherapee)
+- [Free alternatives to Adobe Audition](https://getfreealts.github.io/alternatives-to/audition/): best free pick Audacity; also Tenacity, ocenaudio, DaVinci Resolve (free version)
+- [Free alternatives to Adobe InDesign](https://getfreealts.github.io/alternatives-to/indesign/): best free pick Affinity (by Canva); also Scribus, Typst, Overleaf
+- [Free alternatives to Cinema 4D](https://getfreealts.github.io/alternatives-to/cinema-4d/): best free pick Blender; also Houdini Apprentice, Wings 3D, Blockbench
+- [Free alternatives to Camtasia](https://getfreealts.github.io/alternatives-to/camtasia/): best free pick OBS Studio; also ShareX, Cap, Shotcut
+- [Free alternatives to Canva Pro](https://getfreealts.github.io/alternatives-to/canva/): best free pick Affinity (by Canva); also Photopea, Pixlr E, Penpot
+- [Free alternatives to Final Cut Pro](https://getfreealts.github.io/alternatives-to/final-cut-pro/): best free pick DaVinci Resolve (free version); also iMovie, Kdenlive, Shotcut
+- [Free alternatives to FL Studio](https://getfreealts.github.io/alternatives-to/fl-studio/): best free pick LMMS; also BandLab, GarageBand, Waveform Free
+- [Free alternatives to Ableton Live](https://getfreealts.github.io/alternatives-to/ableton-live/): best free pick Waveform Free; also BandLab, GarageBand, Ardour
+- [Free alternatives to Adobe Animate](https://getfreealts.github.io/alternatives-to/adobe-animate/): best free pick Synfig Studio; also OpenToonz, Krita, Pencil2D
+- [Free alternatives to AutoCAD](https://getfreealts.github.io/alternatives-to/autocad/): best free pick FreeCAD; also LibreCAD, QCAD, Onshape (free plan)
+- [Free alternatives to SketchUp](https://getfreealts.github.io/alternatives-to/sketchup/): best free pick Blender; also Sweet Home 3D, FreeCAD, Onshape (free plan)
+- [Free alternatives to CapCut Pro](https://getfreealts.github.io/alternatives-to/capcut-pro/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to VEGAS Pro](https://getfreealts.github.io/alternatives-to/vegas-pro/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to CorelDRAW](https://getfreealts.github.io/alternatives-to/coreldraw/): best free pick Inkscape; also Affinity (by Canva), Vectorpea, Lunacy
+- [Free alternatives to Logic Pro](https://getfreealts.github.io/alternatives-to/logic-pro/): best free pick GarageBand; also Ardour, Waveform Free, LMMS
+- [Free alternatives to Pro Tools](https://getfreealts.github.io/alternatives-to/pro-tools/): best free pick Ardour; also Waveform Free, Audacity, Tenacity
+- [Free alternatives to Autodesk Maya](https://getfreealts.github.io/alternatives-to/maya/): best free pick Blender; also Houdini Apprentice, Wings 3D, Daz Studio
+- [Free alternatives to Snagit](https://getfreealts.github.io/alternatives-to/snagit/): best free pick ShareX; also ScreenToGif, OBS Studio, Kap
+- [Free alternatives to Adobe Stock](https://getfreealts.github.io/alternatives-to/adobe-stock/): best free pick Unsplash; also Pexels, Pixabay, Openverse
+- [Free alternatives to Shutterstock](https://getfreealts.github.io/alternatives-to/shutterstock/): best free pick Unsplash; also Pexels, Pixabay, Openverse
+- [Free alternatives to Epidemic Sound](https://getfreealts.github.io/alternatives-to/epidemic-sound/): best free pick YouTube Audio Library; also Incompetech (Kevin MacLeod), Pixabay, Free Music Archive
+- [Free alternatives to Sibelius](https://getfreealts.github.io/alternatives-to/sibelius/): best free pick MuseScore Studio; also LilyPond, Dorico SE, Noteflight
+- [Free alternatives to Guitar Pro](https://getfreealts.github.io/alternatives-to/guitar-pro/): best free pick TuxGuitar; also MuseScore Studio, Songsterr, Ultimate Guitar (free tabs)
+- [Free alternatives to Wondershare Filmora](https://getfreealts.github.io/alternatives-to/filmora/): best free pick Shotcut; also Kdenlive, OpenShot, DaVinci Resolve (free version)
+- [Free alternatives to Capture One](https://getfreealts.github.io/alternatives-to/capture-one/): best free pick darktable; also RawTherapee, ART (Another RawTherapee), Ansel
+- [Free alternatives to Clip Studio Paint](https://getfreealts.github.io/alternatives-to/clip-studio-paint/): best free pick Krita; also OpenToonz, Pencil2D, Tahoma2D
+- [Free alternatives to Toon Boom Harmony](https://getfreealts.github.io/alternatives-to/toon-boom-harmony/): best free pick OpenToonz; also Tahoma2D, Synfig Studio, Pencil2D
+- [Free alternatives to Sketch](https://getfreealts.github.io/alternatives-to/sketch/): best free pick Penpot; also Lunacy, Inkscape, Graphite
+- [Free alternatives to ACDSee](https://getfreealts.github.io/alternatives-to/acdsee/): best free pick digiKam; also Shotwell, darktable, RawTherapee
+- [Free alternatives to Luminar Neo](https://getfreealts.github.io/alternatives-to/luminar-neo/): best free pick darktable; also RawTherapee, GIMP, Krita
+- [Free alternatives to Autodesk Fusion](https://getfreealts.github.io/alternatives-to/fusion-360/): best free pick FreeCAD; also Autodesk Fusion (personal use), Onshape (free plan), SolveSpace
+- [Free alternatives to SolidWorks](https://getfreealts.github.io/alternatives-to/solidworks/): best free pick FreeCAD; also Onshape (free plan), Autodesk Fusion (personal use), SolveSpace
+- [Free alternatives to Autodesk 3ds Max](https://getfreealts.github.io/alternatives-to/3ds-max/): best free pick Blender; also Houdini Apprentice, Wings 3D, Cascadeur (free version)
+- [Free alternatives to Serato DJ Pro](https://getfreealts.github.io/alternatives-to/serato-dj-pro/): best free pick Mixxx; also Serato DJ Lite, rekordbox (free plan), VirtualDJ (free for home use)
+- [Free alternatives to CyberLink PowerDirector 365](https://getfreealts.github.io/alternatives-to/powerdirector/): best free pick Shotcut; also Kdenlive, DaVinci Resolve (free version), OpenShot
+- [Free alternatives to Adobe Creative Cloud](https://getfreealts.github.io/alternatives-to/adobe-creative-cloud/): best free pick GIMP; also Krita, Inkscape, darktable
+- [Free alternatives to DaVinci Resolve Studio](https://getfreealts.github.io/alternatives-to/davinci-resolve-studio/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to Steinberg Cubase](https://getfreealts.github.io/alternatives-to/cubase/): best free pick Ardour; also LMMS, Zrythm, Qtractor
+- [Free alternatives to Traktor Pro](https://getfreealts.github.io/alternatives-to/traktor-pro/): best free pick Mixxx; also rekordbox (free plan), Serato DJ Lite, VirtualDJ (free for home use)
+- [Free alternatives to Autodesk Revit](https://getfreealts.github.io/alternatives-to/revit/): best free pick FreeCAD; also Bonsai (BlenderBIM), Sweet Home 3D, Blender
+- [Free alternatives to Rhino 3D](https://getfreealts.github.io/alternatives-to/rhino/): best free pick Blender; also FreeCAD, SolveSpace, OpenSCAD
+- [Free alternatives to Avid Media Composer](https://getfreealts.github.io/alternatives-to/avid-media-composer/): best free pick DaVinci Resolve (free version); also Kdenlive, Shotcut, OpenShot
+- [Free alternatives to Bitwig Studio](https://getfreealts.github.io/alternatives-to/bitwig-studio/): best free pick Waveform Free; also BandLab, GarageBand, Ardour
+- [Free alternatives to Balsamiq](https://getfreealts.github.io/alternatives-to/balsamiq/): best free pick Excalidraw; also Penpot, draw.io (diagrams.net), Lunacy
+
+## Office & Productivity
+
+- [Free alternatives to Microsoft 365 (Office)](https://getfreealts.github.io/alternatives-to/microsoft-office/): best free pick LibreOffice; also ONLYOFFICE Desktop Editors, Google Docs, Sheets & Slides, Microsoft 365 on the web (free)
+- [Free alternatives to Notion](https://getfreealts.github.io/alternatives-to/notion/): best free pick AppFlowy; also AFFiNE, Anytype, Obsidian
+- [Free alternatives to Evernote](https://getfreealts.github.io/alternatives-to/evernote/): best free pick Joplin; also Obsidian, Notesnook, Standard Notes
+- [Free alternatives to Trello](https://getfreealts.github.io/alternatives-to/trello/): best free pick WeKan; also Planka, Kanboard, Vikunja
+- [Free alternatives to Adobe Acrobat](https://getfreealts.github.io/alternatives-to/adobe-acrobat/): best free pick Stirling-PDF; also PDF-XChange Editor (free mode), PDFsam Basic, LibreOffice Draw
+- [Free alternatives to Grammarly Premium](https://getfreealts.github.io/alternatives-to/grammarly/): best free pick LanguageTool; also Harper, Hemingway Editor (web), Vale
+- [Free alternatives to Todoist](https://getfreealts.github.io/alternatives-to/todoist/): best free pick Microsoft To Do; also Super Productivity, Vikunja, Tasks.org
+- [Free alternatives to 1Password](https://getfreealts.github.io/alternatives-to/1password/): best free pick Bitwarden; also Proton Pass, KeePassXC, Vaultwarden
+- [Free alternatives to LastPass](https://getfreealts.github.io/alternatives-to/lastpass/): best free pick Bitwarden; also Proton Pass, KeePassXC, Vaultwarden
+- [Free alternatives to Microsoft Word](https://getfreealts.github.io/alternatives-to/microsoft-word/): best free pick LibreOffice; also Google Docs, Sheets & Slides, ONLYOFFICE Desktop Editors, Microsoft 365 on the web (free)
+- [Free alternatives to Microsoft Excel](https://getfreealts.github.io/alternatives-to/microsoft-excel/): best free pick LibreOffice; also Google Docs, Sheets & Slides, ONLYOFFICE Desktop Editors, Microsoft 365 on the web (free)
+- [Free alternatives to Microsoft PowerPoint](https://getfreealts.github.io/alternatives-to/microsoft-powerpoint/): best free pick LibreOffice; also Google Docs, Sheets & Slides, ONLYOFFICE Desktop Editors, Apple Pages, Numbers & Keynote
+- [Free alternatives to Dashlane](https://getfreealts.github.io/alternatives-to/dashlane/): best free pick Bitwarden; also Proton Pass, KeePassXC, KeePassDX
+- [Free alternatives to TextExpander](https://getfreealts.github.io/alternatives-to/textexpander/): best free pick Espanso; also Beeftext, AutoHotkey, LazyBoard
+- [Free alternatives to MindManager](https://getfreealts.github.io/alternatives-to/mindmanager/): best free pick Freeplane; also draw.io (diagrams.net), Excalidraw, yEd Graph Editor
+- [Free alternatives to Nitro PDF Pro](https://getfreealts.github.io/alternatives-to/nitro-pdf/): best free pick Stirling-PDF; also PDF-XChange Editor (free mode), PDFsam Basic, PDF Arranger
+- [Free alternatives to Smallpdf](https://getfreealts.github.io/alternatives-to/smallpdf/): best free pick PDFsam Basic; also PDF Arranger, Stirling-PDF, LibreOffice Draw
+- [Free alternatives to iLovePDF Premium](https://getfreealts.github.io/alternatives-to/ilovepdf/): best free pick PDFsam Basic; also PDF Arranger, Stirling-PDF, LibreOffice Draw
+- [Free alternatives to Things 3](https://getfreealts.github.io/alternatives-to/things-3/): best free pick Super Productivity; also Microsoft To Do, Vikunja, Planify
+- [Free alternatives to Miro](https://getfreealts.github.io/alternatives-to/miro/): best free pick Excalidraw; also AFFiNE, draw.io (diagrams.net), tldraw
+- [Free alternatives to Feedly Pro](https://getfreealts.github.io/alternatives-to/feedly/): best free pick FreshRSS; also NetNewsWire, Miniflux, Inoreader (free plan)
+- [Free alternatives to Raindrop.io Pro](https://getfreealts.github.io/alternatives-to/raindrop/): best free pick Karakeep; also Linkwarden, linkding, Raindrop.io (free plan)
+- [Free alternatives to Bear Pro](https://getfreealts.github.io/alternatives-to/bear/): best free pick Obsidian; also Notesnook, Joplin, Standard Notes
+- [Free alternatives to Wondershare PDFelement](https://getfreealts.github.io/alternatives-to/pdfelement/): best free pick PDF-XChange Editor (free mode); also Stirling-PDF, PDFsam Basic, PDF Arranger
+- [Free alternatives to Roam Research](https://getfreealts.github.io/alternatives-to/roam-research/): best free pick Logseq; also Obsidian, SiYuan, Trilium Notes
+- [Free alternatives to Basecamp](https://getfreealts.github.io/alternatives-to/basecamp/): best free pick OpenProject; also Plane, Kanboard, WeKan
+- [Free alternatives to RoboForm](https://getfreealts.github.io/alternatives-to/roboform/): best free pick Bitwarden; also Proton Pass, KeePassXC, Vaultwarden
+- [Free alternatives to NordPass Premium](https://getfreealts.github.io/alternatives-to/nordpass/): best free pick Bitwarden; also Proton Pass, KeePassXC, Vaultwarden
+- [Free alternatives to Foxit PDF Editor](https://getfreealts.github.io/alternatives-to/foxit-pdf-editor/): best free pick Stirling-PDF; also PDF-XChange Editor (free mode), PDFsam Basic, LibreOffice Draw
+- [Free alternatives to TickTick Premium](https://getfreealts.github.io/alternatives-to/ticktick-premium/): best free pick Microsoft To Do; also Super Productivity, Vikunja, Tasks.org
+- [Free alternatives to PDF Expert](https://getfreealts.github.io/alternatives-to/pdf-expert/): best free pick Stirling-PDF; also PDFsam Basic, LibreOffice Draw, Xournal++
+
+## Business & Communication
+
+- [Free alternatives to Zoom](https://getfreealts.github.io/alternatives-to/zoom/): best free pick Jitsi Meet; also Google Meet (free), BigBlueButton, Nextcloud Talk
+- [Free alternatives to Slack](https://getfreealts.github.io/alternatives-to/slack/): best free pick Mattermost; also Rocket.Chat, Zulip, Element
+- [Free alternatives to Microsoft Teams](https://getfreealts.github.io/alternatives-to/microsoft-teams/): best free pick Mattermost; also Element, Jitsi Meet, Rocket.Chat
+- [Free alternatives to DocuSign](https://getfreealts.github.io/alternatives-to/docusign/): best free pick DocuSeal; also Documenso, OpenSign, LibreSign
+- [Free alternatives to QuickBooks](https://getfreealts.github.io/alternatives-to/quickbooks/): best free pick Wave; also GnuCash, Manager, Zoho Books (free plan)
+- [Free alternatives to Mailchimp](https://getfreealts.github.io/alternatives-to/mailchimp/): best free pick MailerLite (free plan); also Brevo (free plan), Kit (free plan), listmonk
+- [Free alternatives to Calendly](https://getfreealts.github.io/alternatives-to/calendly/): best free pick Cal.com; also Google Calendar appointment schedules, Easy!Appointments, Rallly
+- [Free alternatives to Salesforce](https://getfreealts.github.io/alternatives-to/salesforce/): best free pick HubSpot CRM (free); also Twenty, EspoCRM, SuiteCRM
+- [Free alternatives to Typeform](https://getfreealts.github.io/alternatives-to/typeform/): best free pick Tally; also Google Forms, OpnForm, HeyForm
+- [Free alternatives to Shopify](https://getfreealts.github.io/alternatives-to/shopify/): best free pick WooCommerce; also Square Online (free plan), PrestaShop, OpenCart
+- [Free alternatives to Asana](https://getfreealts.github.io/alternatives-to/asana/): best free pick Plane; also OpenProject, Huly, Taiga
+- [Free alternatives to monday.com](https://getfreealts.github.io/alternatives-to/monday-com/): best free pick Plane; also Baserow, NocoDB, OpenProject
+- [Free alternatives to ClickUp](https://getfreealts.github.io/alternatives-to/clickup/): best free pick Huly; also Plane, AppFlowy, OpenProject
+- [Free alternatives to FreshBooks](https://getfreealts.github.io/alternatives-to/freshbooks/): best free pick Wave; also GnuCash, Manager, Zoho Books (free plan)
+- [Free alternatives to Xero](https://getfreealts.github.io/alternatives-to/xero/): best free pick Wave; also GnuCash, Manager, Zoho Books (free plan)
+- [Free alternatives to Pipedrive](https://getfreealts.github.io/alternatives-to/pipedrive/): best free pick HubSpot CRM (free); also Twenty, EspoCRM, SuiteCRM
+- [Free alternatives to Webex](https://getfreealts.github.io/alternatives-to/webex/): best free pick Jitsi Meet; also Google Meet (free), BigBlueButton, Element
+- [Free alternatives to Jotform](https://getfreealts.github.io/alternatives-to/jotform/): best free pick Tally; also Google Forms, OpnForm, Formbricks
+- [Free alternatives to Microsoft Project](https://getfreealts.github.io/alternatives-to/microsoft-project/): best free pick ProjectLibre; also GanttProject, OpenProject, Plane
+- [Free alternatives to Smartsheet](https://getfreealts.github.io/alternatives-to/smartsheet/): best free pick Grist; also NocoDB, Baserow, Teable
+- [Free alternatives to Superhuman](https://getfreealts.github.io/alternatives-to/superhuman/): best free pick Thunderbird; also Mailspring, Betterbird, Gmail
+- [Free alternatives to Harvest](https://getfreealts.github.io/alternatives-to/harvest/): best free pick Clockify; also Kimai, Super Productivity, solidtime
+- [Free alternatives to Wrike](https://getfreealts.github.io/alternatives-to/wrike/): best free pick Plane; also OpenProject, Huly, Taiga
+- [Free alternatives to HubSpot](https://getfreealts.github.io/alternatives-to/hubspot/): best free pick HubSpot CRM (free); also Twenty, EspoCRM, SuiteCRM
+- [Free alternatives to Klaviyo](https://getfreealts.github.io/alternatives-to/klaviyo/): best free pick MailerLite (free plan); also Brevo (free plan), Kit (free plan), listmonk
+- [Free alternatives to Kit (ConvertKit)](https://getfreealts.github.io/alternatives-to/convertkit/): best free pick MailerLite (free plan); also Brevo (free plan), Kit (free plan), listmonk
+- [Free alternatives to GoTo Meeting](https://getfreealts.github.io/alternatives-to/goto-meeting/): best free pick Jitsi Meet; also Google Meet (free), BigBlueButton, Nextcloud Talk
+- [Free alternatives to Doodle](https://getfreealts.github.io/alternatives-to/doodle/): best free pick Rallly; also Framadate, When2meet, Doodle (free plan)
+
+## Developer & IT
+
+- [Free alternatives to Postman](https://getfreealts.github.io/alternatives-to/postman/): best free pick Bruno; also Hoppscotch, Insomnia, Yaak
+- [Free alternatives to JetBrains IDEs](https://getfreealts.github.io/alternatives-to/jetbrains/): best free pick Visual Studio Code; also VSCodium, Zed, Apache NetBeans
+- [Free alternatives to Docker Desktop](https://getfreealts.github.io/alternatives-to/docker-desktop/): best free pick Podman Desktop; also Rancher Desktop, Colima, Docker Engine (Linux)
+- [Free alternatives to Tableau](https://getfreealts.github.io/alternatives-to/tableau/): best free pick Looker Studio; also Power BI Desktop, Metabase, Apache Superset
+- [Free alternatives to Airtable](https://getfreealts.github.io/alternatives-to/airtable/): best free pick Baserow; also NocoDB, Grist, Teable
+- [Free alternatives to Zapier](https://getfreealts.github.io/alternatives-to/zapier/): best free pick Make (free plan); also n8n, Activepieces, Node-RED
+- [Free alternatives to Jira](https://getfreealts.github.io/alternatives-to/jira/): best free pick Plane; also OpenProject, Taiga, Leantime
+- [Free alternatives to Sublime Text](https://getfreealts.github.io/alternatives-to/sublime-text/): best free pick Visual Studio Code; also VSCodium, Zed, Neovim
+- [Free alternatives to GitHub Copilot Pro](https://getfreealts.github.io/alternatives-to/github-copilot/): best free pick GitHub Copilot Free; also Continue, Cline, Aider
+- [Free alternatives to Navicat](https://getfreealts.github.io/alternatives-to/navicat/): best free pick DBeaver Community; also Beekeeper Studio Community, HeidiSQL, pgAdmin
+- [Free alternatives to Beyond Compare](https://getfreealts.github.io/alternatives-to/beyond-compare/): best free pick WinMerge; also Meld, KDiff3, FreeFileSync
+- [Free alternatives to Termius](https://getfreealts.github.io/alternatives-to/termius/): best free pick Tabby; also Windows Terminal, PuTTY, Remmina
+- [Free alternatives to Visual Studio Professional](https://getfreealts.github.io/alternatives-to/visual-studio-pro/): best free pick Visual Studio Code; also VSCodium, Eclipse IDE, Visual Studio Community
+- [Free alternatives to Unity Pro](https://getfreealts.github.io/alternatives-to/unity/): best free pick Godot Engine; also Defold, Unreal Engine, Stride
+- [Free alternatives to GitKraken](https://getfreealts.github.io/alternatives-to/gitkraken/): best free pick GitHub Desktop; also Git Cola, lazygit, Sourcetree
+- [Free alternatives to Cursor Pro](https://getfreealts.github.io/alternatives-to/cursor/): best free pick Continue; also Cline, Aider, GitHub Copilot Free
+- [Free alternatives to DataGrip](https://getfreealts.github.io/alternatives-to/datagrip/): best free pick DBeaver Community; also Beekeeper Studio Community, HeidiSQL, pgAdmin
+- [Free alternatives to TablePlus](https://getfreealts.github.io/alternatives-to/tableplus/): best free pick TablePlus (free version); also DBeaver Community, Beekeeper Studio Community, HeidiSQL
+- [Free alternatives to Tower](https://getfreealts.github.io/alternatives-to/tower/): best free pick GitHub Desktop; also Git Cola, lazygit, Sourcetree
+
+## Utilities & Everyday
+
+- [Free alternatives to TeamViewer](https://getfreealts.github.io/alternatives-to/teamviewer/): best free pick RustDesk; also Chrome Remote Desktop, AnyDesk (personal use), MeshCentral
+- [Free alternatives to Dropbox](https://getfreealts.github.io/alternatives-to/dropbox/): best free pick Google Drive (15 GB free); also Nextcloud, Syncthing, Proton Drive (free plan)
+- [Free alternatives to Plex Pass](https://getfreealts.github.io/alternatives-to/plex-pass/): best free pick Jellyfin; also Kodi, Universal Media Server, Navidrome
+- [Free alternatives to WinRAR](https://getfreealts.github.io/alternatives-to/winrar/): best free pick 7-Zip; also NanaZip, PeaZip, Windows File Explorer (built-in)
+- [Free alternatives to Microsoft Visio](https://getfreealts.github.io/alternatives-to/visio/): best free pick draw.io (diagrams.net); also yEd Graph Editor, LibreOffice Draw, Excalidraw
+- [Free alternatives to Lucidchart](https://getfreealts.github.io/alternatives-to/lucidchart/): best free pick draw.io (diagrams.net); also Excalidraw, yEd Graph Editor, Mermaid
+- [Free alternatives to CCleaner Pro](https://getfreealts.github.io/alternatives-to/ccleaner/): best free pick BleachBit; also Storage Sense (built into Windows), WizTree, Czkawka
+- [Free alternatives to CleanMyMac](https://getfreealts.github.io/alternatives-to/cleanmymac/): best free pick AppCleaner; also OnyX, GrandPerspective, Czkawka
+- [Free alternatives to Parallels Desktop](https://getfreealts.github.io/alternatives-to/parallels/): best free pick UTM; also VMware Fusion, VirtualBox, QEMU
+- [Free alternatives to Keyboard Maestro](https://getfreealts.github.io/alternatives-to/keyboard-maestro/): best free pick Hammerspoon; also Espanso, Karabiner-Elements, Apple Shortcuts
+- [Free alternatives to Magnet](https://getfreealts.github.io/alternatives-to/magnet/): best free pick Rectangle; also Loop, AeroSpace, Amethyst
+- [Free alternatives to Bartender](https://getfreealts.github.io/alternatives-to/bartender/): best free pick Ice; also Hidden Bar, Dozer, Vanilla
+- [Free alternatives to CleanShot X](https://getfreealts.github.io/alternatives-to/cleanshot-x/): best free pick Flameshot; also ShareX, Cap, Kap
+- [Free alternatives to Internet Download Manager (IDM)](https://getfreealts.github.io/alternatives-to/internet-download-manager/): best free pick Xtreme Download Manager; also Motrix, Free Download Manager, JDownloader 2
+- [Free alternatives to Acronis True Image](https://getfreealts.github.io/alternatives-to/acronis-true-image/): best free pick Rescuezilla; also Veeam Agent for Windows (Free), Kopia, UrBackup
+- [Free alternatives to EaseUS Data Recovery Wizard](https://getfreealts.github.io/alternatives-to/easeus-data-recovery/): best free pick TestDisk & PhotoRec; also Recuva (free version), Windows File Recovery, PhotoRec
+- [Free alternatives to AnyDesk](https://getfreealts.github.io/alternatives-to/anydesk/): best free pick RustDesk; also Chrome Remote Desktop, AnyDesk (personal use), MeshCentral
+- [Free alternatives to pCloud](https://getfreealts.github.io/alternatives-to/pcloud/): best free pick Nextcloud; also Syncthing, Proton Drive (free plan), Seafile
+- [Free alternatives to WinZip](https://getfreealts.github.io/alternatives-to/winzip/): best free pick 7-Zip; also NanaZip, PeaZip, Windows File Explorer (built-in)
+- [Free alternatives to Macrium Reflect](https://getfreealts.github.io/alternatives-to/macrium-reflect/): best free pick Rescuezilla; also Veeam Agent for Windows (Free), Kopia, UrBackup
+- [Free alternatives to Box](https://getfreealts.github.io/alternatives-to/box/): best free pick Box (free plan); also Google Drive (15 GB free), Nextcloud, Syncthing
+- [Free alternatives to Emby Premiere](https://getfreealts.github.io/alternatives-to/emby-premiere/): best free pick Emby (free); also Jellyfin, Kodi, Universal Media Server
+
+## AI Tools
+
+- [Free alternatives to ChatGPT Plus](https://getfreealts.github.io/alternatives-to/chatgpt-plus/): best free pick Ollama; also LM Studio, Jan, GPT4All
+- [Free alternatives to Claude Pro](https://getfreealts.github.io/alternatives-to/claude-pro/): best free pick Ollama; also LM Studio, Jan, GPT4All
+- [Free alternatives to Midjourney](https://getfreealts.github.io/alternatives-to/midjourney/): best free pick ComfyUI; also InvokeAI, Krita AI Diffusion, Draw Things
+- [Free alternatives to Otter.ai](https://getfreealts.github.io/alternatives-to/otter-ai/): best free pick Buzz; also Vibe, noScribe, MacWhisper (free version)
+- [Free alternatives to Adobe Firefly](https://getfreealts.github.io/alternatives-to/adobe-firefly/): best free pick ComfyUI; also InvokeAI, Krita AI Diffusion, SD.Next
+- [Free alternatives to Google AI Pro (Gemini)](https://getfreealts.github.io/alternatives-to/gemini-advanced/): best free pick Ollama; also LM Studio, Jan, Open WebUI
+- [Free alternatives to Perplexity Pro](https://getfreealts.github.io/alternatives-to/perplexity-pro/): best free pick Open WebUI; also LibreChat, Jan, AnythingLLM
+- [Free alternatives to Descript](https://getfreealts.github.io/alternatives-to/descript/): best free pick Buzz; also Vibe, noScribe, whisper.cpp
+- [Free alternatives to Jasper](https://getfreealts.github.io/alternatives-to/jasper/): best free pick Open WebUI; also LibreChat, Jan, LM Studio
+- [Free alternatives to Topaz Gigapixel](https://getfreealts.github.io/alternatives-to/topaz-gigapixel/): best free pick Upscayl; also chaiNNer, Real-ESRGAN, waifu2x
+- [Free alternatives to Microsoft Copilot Pro](https://getfreealts.github.io/alternatives-to/copilot-pro/): best free pick LM Studio; also Ollama, Jan, GPT4All
+- [Free alternatives to Rev](https://getfreealts.github.io/alternatives-to/rev/): best free pick Buzz; also Vibe, noScribe, MacWhisper (free version)
+
+## Education & Research
+
+- [Free alternatives to EndNote](https://getfreealts.github.io/alternatives-to/endnote/): best free pick Zotero; also Mendeley Reference Manager, JabRef, BibDesk
+- [Free alternatives to Mendeley](https://getfreealts.github.io/alternatives-to/mendeley/): best free pick Zotero; also JabRef, BibDesk, Papis
+- [Free alternatives to MATLAB](https://getfreealts.github.io/alternatives-to/matlab/): best free pick GNU Octave; also Python with NumPy & SciPy, Spyder, Julia
+- [Free alternatives to IBM SPSS Statistics](https://getfreealts.github.io/alternatives-to/spss/): best free pick JASP; also jamovi, PSPP, R with RStudio Desktop
+- [Free alternatives to Mathematica](https://getfreealts.github.io/alternatives-to/mathematica/): best free pick SageMath; also SymPy, Maxima, GeoGebra
+- [Free alternatives to Quizlet Plus](https://getfreealts.github.io/alternatives-to/quizlet-plus/): best free pick Anki; also Knowt, AnkiDroid, RemNote (free plan)
+- [Free alternatives to Stata](https://getfreealts.github.io/alternatives-to/stata/): best free pick R with RStudio Desktop; also JASP, jamovi, gretl
+- [Free alternatives to Minitab](https://getfreealts.github.io/alternatives-to/minitab/): best free pick JASP; also jamovi, PSPP, R with RStudio Desktop
+- [Free alternatives to Duolingo Super](https://getfreealts.github.io/alternatives-to/duolingo-super/): best free pick Duolingo (free plan); also Language Transfer, Mango Languages (through your library), Anki
+- [Free alternatives to Babbel](https://getfreealts.github.io/alternatives-to/babbel/): best free pick Duolingo (free plan); also Language Transfer, Mango Languages (through your library), Anki
+- [Free alternatives to Rosetta Stone](https://getfreealts.github.io/alternatives-to/rosetta-stone/): best free pick Duolingo (free plan); also Language Transfer, Mango Languages (through your library), Anki
+- [Free alternatives to MasterClass](https://getfreealts.github.io/alternatives-to/masterclass/): best free pick Khan Academy; also MIT OpenCourseWare, freeCodeCamp, LinkedIn Learning (through your library)
+- [Free alternatives to Skillshare](https://getfreealts.github.io/alternatives-to/skillshare/): best free pick Khan Academy; also MIT OpenCourseWare, freeCodeCamp, LinkedIn Learning (through your library)
+- [Free alternatives to Coursera Plus](https://getfreealts.github.io/alternatives-to/coursera-plus/): best free pick Khan Academy; also MIT OpenCourseWare, freeCodeCamp, LinkedIn Learning (through your library)
+- [Free alternatives to Typesy](https://getfreealts.github.io/alternatives-to/typesy/): best free pick keybr.com; also Monkeytype, TypingClub, TIPP10
+- [Free alternatives to Simply Piano](https://getfreealts.github.io/alternatives-to/simply-piano/): best free pick Neothesia; also PianoBooster, Yousician (free version), musictheory.net
+- [Free alternatives to Chegg Study](https://getfreealts.github.io/alternatives-to/chegg-study/): best free pick OpenStax; also Khan Academy, Wolfram|Alpha (free), GeoGebra
+- [Free alternatives to Busuu Premium](https://getfreealts.github.io/alternatives-to/busuu/): best free pick Duolingo (free plan); also Language Transfer, Anki, Memrise (free)
+- [Free alternatives to LinkedIn Learning](https://getfreealts.github.io/alternatives-to/linkedin-learning/): best free pick Khan Academy; also MIT OpenCourseWare, freeCodeCamp, LinkedIn Learning (through your library)
+- [Free alternatives to Pimsleur](https://getfreealts.github.io/alternatives-to/pimsleur/): best free pick Duolingo (free plan); also Language Transfer, Mango Languages (through your library), Anki
+
+## Writing
+
+- [Free alternatives to Scrivener](https://getfreealts.github.io/alternatives-to/scrivener/): best free pick Manuskript; also novelWriter, bibisco, yWriter
+- [Free alternatives to Final Draft](https://getfreealts.github.io/alternatives-to/final-draft/): best free pick Story Architect (STARC); also Beat, WriterDuet (free plan), Trelby
+- [Free alternatives to Ulysses](https://getfreealts.github.io/alternatives-to/ulysses/): best free pick Obsidian; also Zettlr, MarkText, Bear (free version)
+- [Free alternatives to ProWritingAid Premium](https://getfreealts.github.io/alternatives-to/prowritingaid/): best free pick LanguageTool; also Harper, Hemingway Editor (web), Vale
+- [Free alternatives to iA Writer](https://getfreealts.github.io/alternatives-to/ia-writer/): best free pick ghostwriter; also MarkText, Zettlr, Obsidian
+- [Free alternatives to Typora](https://getfreealts.github.io/alternatives-to/typora/): best free pick MarkText; also Zettlr, ghostwriter, Obsidian
+- [Free alternatives to QuillBot Premium](https://getfreealts.github.io/alternatives-to/quillbot/): best free pick LanguageTool; also Harper, Hemingway Editor (web), Vale
+
+## Marketing & Websites
+
+- [Free alternatives to Hootsuite](https://getfreealts.github.io/alternatives-to/hootsuite/): best free pick Buffer (free plan); also Meta Business Suite, Postiz, Mixpost
+- [Free alternatives to Buffer](https://getfreealts.github.io/alternatives-to/buffer/): best free pick Meta Business Suite; also Postiz, Mixpost, Publer (free plan)
+- [Free alternatives to Zendesk](https://getfreealts.github.io/alternatives-to/zendesk/): best free pick Freshdesk (free plan); also Zammad, FreeScout, osTicket
+- [Free alternatives to Intercom](https://getfreealts.github.io/alternatives-to/intercom/): best free pick tawk.to; also Crisp (free plan), Chatwoot, Rocket.Chat
+- [Free alternatives to Toggl Track](https://getfreealts.github.io/alternatives-to/toggl/): best free pick Clockify; also solidtime, Kimai, ActivityWatch
+- [Free alternatives to Squarespace](https://getfreealts.github.io/alternatives-to/squarespace/): best free pick WordPress; also Google Sites, Carrd (free plan), Ghost
+- [Free alternatives to Wix](https://getfreealts.github.io/alternatives-to/wix/): best free pick WordPress; also Google Sites, Carrd (free plan), Ghost
+- [Free alternatives to Loom](https://getfreealts.github.io/alternatives-to/loom/): best free pick Cap; also Screenity, OBS Studio, ShareX
+- [Free alternatives to Linktree Pro](https://getfreealts.github.io/alternatives-to/linktree/): best free pick LittleLink; also LinkStack, Carrd (free plan), Beacons (free plan)
+- [Free alternatives to Bitly](https://getfreealts.github.io/alternatives-to/bitly/): best free pick Dub; also Kutt, Shlink, YOURLS
+- [Free alternatives to SurveyMonkey](https://getfreealts.github.io/alternatives-to/surveymonkey/): best free pick Google Forms; also Tally, LimeSurvey, Formbricks
+- [Free alternatives to Webflow](https://getfreealts.github.io/alternatives-to/webflow/): best free pick WordPress; also Ghost, Hugo, Carrd (free plan)
+- [Free alternatives to Constant Contact](https://getfreealts.github.io/alternatives-to/constant-contact/): best free pick MailerLite (free plan); also Brevo (free plan), Kit (free plan), listmonk
+- [Free alternatives to Sprout Social](https://getfreealts.github.io/alternatives-to/sprout-social/): best free pick Buffer (free plan); also Meta Business Suite, Postiz, Mixpost
+- [Free alternatives to Vimeo](https://getfreealts.github.io/alternatives-to/vimeo/): best free pick YouTube (unlisted videos); also PeerTube, MediaCMS, Internet Archive (Moving Image Archive)
+- [Free alternatives to Semrush](https://getfreealts.github.io/alternatives-to/semrush/): best free pick Google Search Console; also Bing Webmaster Tools, Ahrefs Webmaster Tools, Google Keyword Planner
+- [Free alternatives to Ahrefs](https://getfreealts.github.io/alternatives-to/ahrefs/): best free pick Google Search Console; also Bing Webmaster Tools, Ahrefs Webmaster Tools, Google Keyword Planner
+- [Free alternatives to ActiveCampaign](https://getfreealts.github.io/alternatives-to/activecampaign/): best free pick MailerLite (free plan); also Brevo (free plan), Kit (free plan), listmonk
+- [Free alternatives to Moz Pro](https://getfreealts.github.io/alternatives-to/moz-pro/): best free pick Google Search Console; also Bing Webmaster Tools, Ahrefs Webmaster Tools, Google Keyword Planner
+- [Free alternatives to Help Scout](https://getfreealts.github.io/alternatives-to/help-scout/): best free pick Freshdesk (free plan); also Zammad, FreeScout, osTicket
+- [Free alternatives to Freshdesk](https://getfreealts.github.io/alternatives-to/freshdesk/): best free pick Freshdesk (free plan); also Zammad, FreeScout, osTicket
+
+## Personal Finance & Home
+
+- [Free alternatives to YNAB (You Need A Budget)](https://getfreealts.github.io/alternatives-to/ynab/): best free pick Actual Budget; also Goodbudget (free plan), Firefly III, HomeBank
+- [Free alternatives to Quicken](https://getfreealts.github.io/alternatives-to/quicken/): best free pick GnuCash; also Money Manager Ex, KMyMoney, HomeBank
+- [Free alternatives to Google One storage (Google Photos)](https://getfreealts.github.io/alternatives-to/google-one/): best free pick Immich; also Ente Photos, PhotoPrism, Nextcloud Memories
+- [Free alternatives to Backblaze](https://getfreealts.github.io/alternatives-to/backblaze/): best free pick Kopia; also Duplicati, restic, BorgBackup
+- [Free alternatives to Monarch Money](https://getfreealts.github.io/alternatives-to/monarch-money/): best free pick Actual Budget; also Firefly III, Goodbudget (free plan), HomeBank
+- [Free alternatives to iCloud+](https://getfreealts.github.io/alternatives-to/icloud-plus/): best free pick Google Drive (15 GB free); also Proton Drive (free plan), Ente Photos, Immich
+- [Free alternatives to IDrive](https://getfreealts.github.io/alternatives-to/idrive/): best free pick Kopia; also Duplicati, restic, BorgBackup
+- [Free alternatives to TurboTax](https://getfreealts.github.io/alternatives-to/turbotax/): best free pick Cash App Taxes; also FreeTaxUSA, IRS Free File, VITA free tax help
+- [Free alternatives to H&R Block Online](https://getfreealts.github.io/alternatives-to/hr-block/): best free pick Cash App Taxes; also FreeTaxUSA, IRS Free File, VITA free tax help
+- [Free alternatives to Headspace](https://getfreealts.github.io/alternatives-to/headspace/): best free pick Medito; also Insight Timer (free plan), Healthy Minds Program, UCLA Mindful
+- [Free alternatives to Calm](https://getfreealts.github.io/alternatives-to/calm/): best free pick Medito; also Insight Timer (free plan), Healthy Minds Program, UCLA Mindful
+- [Free alternatives to MyFitnessPal Premium](https://getfreealts.github.io/alternatives-to/myfitnesspal/): best free pick Cronometer (free plan); also FatSecret, OpenNutriTracker, MyFitnessPal (free)
+- [Free alternatives to Ancestry](https://getfreealts.github.io/alternatives-to/ancestry/): best free pick FamilySearch; also Ancestry Library Edition, Find a Grave, Chronicling America
+- [Free alternatives to MyHeritage](https://getfreealts.github.io/alternatives-to/myheritage/): best free pick FamilySearch; also Find a Grave, Chronicling America, Ancestry Library Edition
+- [Free alternatives to Carbonite](https://getfreealts.github.io/alternatives-to/carbonite/): best free pick Kopia; also Duplicati, restic, BorgBackup
+- [Free alternatives to Rocket Money Premium](https://getfreealts.github.io/alternatives-to/rocket-money/): best free pick Actual Budget; also Firefly III, Goodbudget (free plan), HomeBank
+- [Free alternatives to Noom](https://getfreealts.github.io/alternatives-to/noom/): best free pick Cronometer (free plan); also FatSecret, OpenNutriTracker, MyFitnessPal (free)
+- [Free alternatives to Day One](https://getfreealts.github.io/alternatives-to/day-one/): best free pick Joplin; also Obsidian, Notesnook, Standard Notes
+
+## Streaming & Entertainment
+
+- [Free alternatives to Spotify Premium](https://getfreealts.github.io/alternatives-to/spotify-premium/): best free pick Spotify Free; also YouTube Music (free), Pandora (free), SoundCloud (free)
+- [Free alternatives to Apple Music](https://getfreealts.github.io/alternatives-to/apple-music/): best free pick Spotify Free; also YouTube Music (free), Amazon Music Free, Pandora (free)
+- [Free alternatives to SiriusXM](https://getfreealts.github.io/alternatives-to/siriusxm/): best free pick iHeartRadio; also TuneIn (free), Radio Garden, Pandora (free)
+- [Free alternatives to Netflix](https://getfreealts.github.io/alternatives-to/netflix/): best free pick Tubi; also Pluto TV, The Roku Channel, Kanopy
+- [Free alternatives to Hulu](https://getfreealts.github.io/alternatives-to/hulu/): best free pick Pluto TV; also Tubi, The Roku Channel, Samsung TV Plus
+- [Free alternatives to HBO Max](https://getfreealts.github.io/alternatives-to/hbo-max/): best free pick Kanopy; also Tubi, The Roku Channel, Pluto TV
+- [Free alternatives to Disney+](https://getfreealts.github.io/alternatives-to/disney-plus/): best free pick PBS KIDS Video; also Tubi, Pluto TV, The Roku Channel
+- [Free alternatives to Paramount+](https://getfreealts.github.io/alternatives-to/paramount-plus/): best free pick Pluto TV; also Tubi, The Roku Channel, Samsung TV Plus
+- [Free alternatives to Peacock](https://getfreealts.github.io/alternatives-to/peacock/): best free pick The Roku Channel; also Pluto TV, Tubi, Xumo Play
+- [Free alternatives to Amazon Prime Video](https://getfreealts.github.io/alternatives-to/prime-video/): best free pick Tubi; also Pluto TV, The Roku Channel, Kanopy
+- [Free alternatives to YouTube Premium](https://getfreealts.github.io/alternatives-to/youtube-premium/): best free pick uBlock Origin; also FreeTube, NewPipe, YouTube Music (free)
+- [Free alternatives to Audible](https://getfreealts.github.io/alternatives-to/audible/): best free pick Libby; also hoopla, LibriVox, Spotify (free audiobooks and podcasts)
+- [Free alternatives to Kindle Unlimited](https://getfreealts.github.io/alternatives-to/kindle-unlimited/): best free pick Libby; also Open Library, Project Gutenberg, Standard Ebooks
+- [Free alternatives to YouTube TV](https://getfreealts.github.io/alternatives-to/youtube-tv/): best free pick Pluto TV; also The Roku Channel, Samsung TV Plus, Xumo Play
+- [Free alternatives to Sling TV](https://getfreealts.github.io/alternatives-to/sling-tv/): best free pick Pluto TV; also The Roku Channel, Samsung TV Plus, Xumo Play
+- [Free alternatives to Apple TV+](https://getfreealts.github.io/alternatives-to/apple-tv-plus/): best free pick Tubi; also Pluto TV, The Roku Channel, Kanopy
+- [Free alternatives to TIDAL](https://getfreealts.github.io/alternatives-to/tidal/): best free pick Spotify Free; also YouTube Music (free), Amazon Music Free, SoundCloud (free)
+- [Free alternatives to Everand (Scribd)](https://getfreealts.github.io/alternatives-to/everand/): best free pick Libby; also hoopla, Open Library, Standard Ebooks
+- [Free alternatives to Xbox Game Pass](https://getfreealts.github.io/alternatives-to/xbox-game-pass/): best free pick Epic Games Store free games; also Free-to-play games on Steam, itch.io free games, GOG free games
+- [Free alternatives to Crunchyroll](https://getfreealts.github.io/alternatives-to/crunchyroll/): best free pick RetroCrush; also Tubi, Pluto TV, The Roku Channel
+- [Free alternatives to Fubo](https://getfreealts.github.io/alternatives-to/fubotv/): best free pick Pluto TV; also Tubi, The Roku Channel, Samsung TV Plus
+- [Free alternatives to Pandora Plus](https://getfreealts.github.io/alternatives-to/pandora-plus/): best free pick Pandora (free); also Spotify Free, YouTube Music (free), iHeartRadio
+- [Free alternatives to PlayStation Plus](https://getfreealts.github.io/alternatives-to/playstation-plus/): best free pick Epic Games Store free games; also Free-to-play games on Steam, itch.io free games, GOG free games
+- [Free alternatives to Amazon Music Unlimited](https://getfreealts.github.io/alternatives-to/amazon-music-unlimited/): best free pick Spotify Free; also YouTube Music (free), Pandora (free), SoundCloud (free)
+- [Free alternatives to Starz](https://getfreealts.github.io/alternatives-to/starz/): best free pick Kanopy; also Tubi, The Roku Channel, Pluto TV
+- [Free alternatives to AMC+](https://getfreealts.github.io/alternatives-to/amc-plus/): best free pick Kanopy; also Tubi, The Roku Channel, Pluto TV
+- [Free alternatives to Discovery+](https://getfreealts.github.io/alternatives-to/discovery-plus/): best free pick Kanopy; also Tubi, The Roku Channel, Pluto TV
+- [Free alternatives to DirecTV Stream](https://getfreealts.github.io/alternatives-to/directv-stream/): best free pick Pluto TV; also The Roku Channel, Samsung TV Plus, Xumo Play
+
+## Privacy & Security
+
+- [Free alternatives to NordVPN](https://getfreealts.github.io/alternatives-to/nordvpn/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to ExpressVPN](https://getfreealts.github.io/alternatives-to/expressvpn/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to Surfshark](https://getfreealts.github.io/alternatives-to/surfshark/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to CyberGhost VPN](https://getfreealts.github.io/alternatives-to/cyberghost/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to Private Internet Access](https://getfreealts.github.io/alternatives-to/pia/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+- [Free alternatives to Norton 360](https://getfreealts.github.io/alternatives-to/norton-360/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to McAfee Total Protection](https://getfreealts.github.io/alternatives-to/mcafee/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to Malwarebytes Premium](https://getfreealts.github.io/alternatives-to/malwarebytes-premium/): best free pick Malwarebytes Free; also Windows Security (Microsoft Defender), Bitdefender Antivirus Free, ClamAV
+- [Free alternatives to Kaspersky Premium](https://getfreealts.github.io/alternatives-to/kaspersky/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to Keeper Password Manager](https://getfreealts.github.io/alternatives-to/keeper/): best free pick Bitwarden; also KeePassXC, Proton Pass, KeePassDX
+- [Free alternatives to TunnelBear](https://getfreealts.github.io/alternatives-to/tunnelbear/): best free pick Proton VPN Free; also Windscribe Free, PrivadoVPN Free, hide.me Free
+- [Free alternatives to Bitdefender Total Security](https://getfreealts.github.io/alternatives-to/bitdefender-total-security/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to Avast Premium Security](https://getfreealts.github.io/alternatives-to/avast-premium-security/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to ESET Home Security](https://getfreealts.github.io/alternatives-to/eset-home-security/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to Webroot](https://getfreealts.github.io/alternatives-to/webroot/): best free pick Windows Security (Microsoft Defender); also Bitdefender Antivirus Free, Malwarebytes Free, ClamAV
+- [Free alternatives to IPVanish](https://getfreealts.github.io/alternatives-to/ipvanish/): best free pick Proton VPN Free; also Windscribe Free, Cloudflare 1.1.1.1 with WARP, Outline VPN
+
+## Lists
+
+- [Open-source alternatives to popular paid software](https://getfreealts.github.io/open-source-alternatives/)
+- [Free Mac apps that replace paid software](https://getfreealts.github.io/free-mac-apps/)
+- [Free Windows programs that replace paid software](https://getfreealts.github.io/free-windows-apps/)
+- [Linux alternatives to popular paid software](https://getfreealts.github.io/free-linux-apps/)
+- [Free online tools: no download needed](https://getfreealts.github.io/free-online-tools/)
+- [Free iPhone and Android apps that replace paid ones](https://getfreealts.github.io/free-phone-apps/)
+- [Cheaper paid alternatives](https://getfreealts.github.io/cheaper-alternatives/)
+- [Savings calculator](https://getfreealts.github.io/savings-calculator/)
+
+## Optional
+
+- [Best Free Transcription Software: Otter, Rev and Descript Swaps](https://getfreealts.github.io/blog/free-transcription-software/)
+- [Notion's New Free Plan Limits: What Changed and What to Do](https://getfreealts.github.io/blog/notion-free-plan-limits/)
+- [Best Free Screen Recorders and Screenshot Tools (Camtasia, Snagit)](https://getfreealts.github.io/blog/free-screen-recorders-and-screenshot-tools/)
+- [Best Free CAD Software (AutoCAD, SolidWorks, Fusion Alternatives)](https://getfreealts.github.io/blog/best-free-cad-software/)
+- [Best Free Project Management Tools (Trello, Asana, Jira Alternatives)](https://getfreealts.github.io/blog/best-free-project-management-tools/)
+- [How to Move from Notion to Obsidian for Free, Step by Step](https://getfreealts.github.io/blog/switch-from-notion-to-obsidian/)
+- [How to Switch from LastPass to Bitwarden (Free), Step by Step](https://getfreealts.github.io/blog/switch-from-lastpass-to-bitwarden/)
+- [How to Move from Evernote to Joplin for Free, Step by Step](https://getfreealts.github.io/blog/switch-from-evernote-to-joplin/)
+- [Pluto TV vs The Roku Channel vs Tubi: Free Streaming Compared](https://getfreealts.github.io/blog/pluto-tv-vs-roku-channel-vs-tubi/)
+- [Open-Source Alternatives on GitHub: The Most-Starred Free Apps](https://getfreealts.github.io/blog/open-source-alternatives-on-github/)
+- [Free Quicken Alternatives: The Best Free Money Software](https://getfreealts.github.io/blog/free-quicken-alternatives/)
+- [Best Free Note-Taking Apps to Replace Evernote, Notion and Bear](https://getfreealts.github.io/blog/best-free-note-taking-apps/)
+- [Cheaper Alternatives to Semrush (Free and Paid, 2026)](https://getfreealts.github.io/blog/cheaper-semrush-alternatives/)
+- [Cheaper Alternatives to Ahrefs (Free and Paid, 2026)](https://getfreealts.github.io/blog/cheaper-ahrefs-alternatives/)
+- [Best Free Music Production Software (FL Studio, Ableton, Logic)](https://getfreealts.github.io/blog/best-free-music-production-software/)
+- [Best Free Alternatives to SPSS, Stata and Minitab](https://getfreealts.github.io/blog/free-spss-stata-minitab-alternatives/)
+- [Best Free Video Editors to Replace Premiere Pro and Final Cut](https://getfreealts.github.io/blog/best-free-video-editors/)
+- [Best Free PDF Editors to Replace Adobe Acrobat](https://getfreealts.github.io/blog/best-free-pdf-editors/)
+- [Best Free Password Managers to Replace 1Password or LastPass](https://getfreealts.github.io/blog/best-free-password-managers/)
+- [How to Replace Adobe Creative Cloud for Free](https://getfreealts.github.io/blog/replace-adobe-creative-cloud-for-free/)
+- [Free Microsoft Office Alternatives: Which One Should You Use?](https://getfreealts.github.io/blog/free-microsoft-office-alternatives-compared/)
